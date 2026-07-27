@@ -15,5 +15,11 @@ class Program
         // Console.WriteLine($"Copies in stock: {book.copiesInStock}");
         //This will compile because copiesInStock is internal, And internal member can be accessed inside the same namespace.
         #endregion
+
+        #region Question03
+        Book book = new Book();
+        book.Title = "Clean Code";
+        Console.WriteLine($"Book title: {book.Title}");
+        #endregion
     }
 }
