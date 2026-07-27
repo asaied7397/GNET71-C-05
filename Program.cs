@@ -51,5 +51,21 @@ class Program
         // Genre parsedGenre = Enum.Parse<Genre>(genreText);
         // Console.WriteLine($"Parsed genre: {parsedGenre}");
         #endregion
+
+        #region Question09
+        // string invalidGenreText = "Mystery";
+        // bool isValidGenre = Enum.TryParse(
+        //     invalidGenreText,
+        //     out Genre parsedInvalidGenre
+        // );
+        // if (isValidGenre)
+        // {
+        //     Console.WriteLine($"Parsed genre: {parsedInvalidGenre}");
+        // }
+        // else
+        // {
+        //     Console.WriteLine("Unknown genre");
+        // }
+        #endregion
     }
 }
