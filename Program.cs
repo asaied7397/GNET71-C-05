@@ -17,9 +17,15 @@ class Program
         #endregion
 
         #region Question03
-        Book book = new Book();
-        book.Title = "Clean Code";
-        Console.WriteLine($"Book title: {book.Title}");
+        // Book book = new Book();
+        // book.Title = "Clean Code";
+        // Console.WriteLine($"Book title: {book.Title}");
+        #endregion
+
+        #region Question04
+        // Book book = new Book();
+        // book.Genre = Genre.Science;
+        // Console.WriteLine($"Book genre: {book.Genre}");
         #endregion
     }
 }
