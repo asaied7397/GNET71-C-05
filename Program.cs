@@ -33,5 +33,11 @@ class Program
         // Console.WriteLine($"NonFiction: {(int)Genre.NonFiction}");
         // Console.WriteLine($"Science: {(int)Genre.Science}");
         #endregion
+
+        #region Question06
+        // int genreNumber = 1;
+        // Genre genreFromNumber = (Genre)genreNumber;
+        // Console.WriteLine($"Genre from number: {genreFromNumber}");
+        #endregion
     }
 }
