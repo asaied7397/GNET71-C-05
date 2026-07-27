@@ -39,5 +39,11 @@ class Program
         // Genre genreFromNumber = (Genre)genreNumber;
         // Console.WriteLine($"Genre from number: {genreFromNumber}");
         #endregion
+
+        #region Question07
+        // Genre genre = Genre.Fiction;
+        // string genreString = genre.ToString();
+        // Console.WriteLine($"Genre as string: {genreString}");
+        #endregion
     }
 }
