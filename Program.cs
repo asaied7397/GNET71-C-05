@@ -45,5 +45,11 @@ class Program
         // string genreString = genre.ToString();
         // Console.WriteLine($"Genre as string: {genreString}");
         #endregion
+
+        #region Question08
+        // string genreText = "Science";
+        // Genre parsedGenre = Enum.Parse<Genre>(genreText);
+        // Console.WriteLine($"Parsed genre: {parsedGenre}");
+        #endregion
     }
 }
