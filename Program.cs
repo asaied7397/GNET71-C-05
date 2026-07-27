@@ -27,5 +27,11 @@ class Program
         // book.Genre = Genre.Science;
         // Console.WriteLine($"Book genre: {book.Genre}");
         #endregion
+
+        #region Question05
+        // Console.WriteLine($"Fiction: {(int)Genre.Fiction}");
+        // Console.WriteLine($"NonFiction: {(int)Genre.NonFiction}");
+        // Console.WriteLine($"Science: {(int)Genre.Science}");
+        #endregion
     }
 }
