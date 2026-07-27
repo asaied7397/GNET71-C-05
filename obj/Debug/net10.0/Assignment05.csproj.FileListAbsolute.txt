@@ -1,0 +1,15 @@
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/bin/Debug/net10.0/Assignment05
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/bin/Debug/net10.0/Assignment05.deps.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/bin/Debug/net10.0/Assignment05.runtimeconfig.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/bin/Debug/net10.0/Assignment05.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/bin/Debug/net10.0/Assignment05.pdb
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.AssemblyInfoInputs.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.AssemblyInfo.cs
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.csproj.CoreCompileInputs.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.sourcelink.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/refint/Assignment05.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.pdb
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/Assignment05.genruntimeconfig.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment05/obj/Debug/net10.0/ref/Assignment05.dll

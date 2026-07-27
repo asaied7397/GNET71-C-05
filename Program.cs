@@ -9,5 +9,11 @@ class Program
         // Console.WriteLine(book.password);
         //This will not compile because password is private, And private member can only be accessed inside the same class.
         #endregion
+
+        #region Question02
+        // Book book = new Book();
+        // Console.WriteLine($"Copies in stock: {book.copiesInStock}");
+        //This will compile because copiesInStock is internal, And internal member can be accessed inside the same namespace.
+        #endregion
     }
 }
